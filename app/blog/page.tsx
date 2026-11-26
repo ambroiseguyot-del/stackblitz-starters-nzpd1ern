@@ -3,6 +3,14 @@ import Link from 'next/link';
 
 const articles = [
   {
+    href: '/blog/budget-famille-nombreuse',
+    category: 'Budget & dépenses',
+    title: 'Budget famille nombreuse : combien faut-il gagner en 2026 ?',
+    desc: 'Barèmes CAF, unités de consommation Insee et simulations pour comprendre le budget avec plusieurs enfants.',
+    duration: '7 min',
+    tag: 'GUIDE BUDGET 2026',
+  },
+  {
     href: '/blog/creche-ou-assistante-maternelle-2026',
     category: 'Modes de garde',
     title: 'Crèche ou assistante maternelle : quel mode de garde coûte le moins cher en 2026 ?',

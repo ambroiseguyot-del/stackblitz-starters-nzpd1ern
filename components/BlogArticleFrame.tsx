@@ -48,6 +48,7 @@ export default function BlogArticleFrame({
           </div>
           <div className="bb-blog-side-card bb-blog-side-compact">
             <strong>À consulter également</strong>
+            <Link href="/blog/budget-famille-nombreuse">Le budget d’une famille nombreuse</Link>
             <Link href="/blog/cout-bebe-premiere-annee">Le coût d'un bébé la première année</Link>
             <Link href="/blog/aides-caf-bebe-2026">Les aides CAF pour bébé en 2026</Link>
             <Link href="/blog/creche-ou-assistante-maternelle-2026">Crèche ou assistante maternelle en 2026</Link>

@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/budget', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/comparaison', priority: 0.75, changeFrequency: 'monthly' as const },
     { path: '/informations', priority: 0.75, changeFrequency: 'monthly' as const },
+    { path: '/blog/budget-famille-nombreuse', priority: 0.75, changeFrequency: 'monthly' as const },
     { path: '/blog', priority: 0.7, changeFrequency: 'weekly' as const },
     { path: '/blog/aides-caf-bebe-2026', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/blog/cout-bebe-premiere-annee', priority: 0.7, changeFrequency: 'monthly' as const },
